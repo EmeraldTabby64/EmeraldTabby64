@@ -1,16 +1,20 @@
-## Hi there 👋
+# Good evening, I'm EmeraldTabby64 💻
 
-<!--
-**EmeraldTabby64/EmeraldTabby64** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Game developer · Haskell
 
-Here are some ideas to get you started:
+> Greetings. Security researcher, Elixir enjoyer. Enjoys writing Python & SQL. 🌿
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Things I build with
+
+- `Java`
+- `Kotlin & Android`
+- `PHP`
+- `Rust & WebAssembly`
+- `Python & Flask`
+
+### Quick intro
+
+- 🔭 Currently building a data pipeline
+- 🌱 Learning Greek and Italian
+- 📍 Based in Washington, DC
+- ⚡ Enjoys skiing
